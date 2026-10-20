@@ -16,7 +16,7 @@
 
 This specification defines the ProofRegister™ API: the interface by which ProofBundles are submitted to ProofRegister™, queried by third parties, and verified by agents performing PP-A2P™ trust handshakes.
 
-ProofRegister™ (proofregister.com) is the canonical public append-only ledger of ProofBundle™ records operated by HACKERverse. This specification defines the API surface that any conformant ProofRegister™ implementation must expose.
+ProofRegister™ (proofregister.com) is the canonical public append-only ledger of ProofBundle™ records operated by Craig Thomas Ellrod. This specification defines the API surface that any conformant ProofRegister™ implementation must expose.
 
 ---
 
@@ -55,7 +55,7 @@ This API is designed to be simple enough for any agent to query in real time dur
 https://proofregister.com/api/v1
 ```
 
-All endpoints are HTTPS. No authentication required for queries. Submission requires an API key issued by HACKERverse.
+All endpoints are HTTPS. No authentication required for queries. Submission requires an API key issued by Craig Thomas Ellrod.
 
 ---
 
@@ -153,7 +153,7 @@ Sets `status` to `revoked`. Record is never deleted. Revocation is permanent and
 
 Enterprise deployments running ProofServer may submit bundles to ProofRegister™ via this API. ProofServer instances are issued a dedicated API key scoped to their organization.
 
-Internal ProofServer bundles that are submitted to ProofRegister™ become part of the public record and are queryable by any third party. Organizations that require private anchoring must contact HACKERverse for enterprise terms.
+Internal ProofServer bundles that are submitted to ProofRegister™ become part of the public record and are queryable by any third party. Organizations that require private anchoring must contact Craig Thomas Ellrod for enterprise terms.
 
 ---
 
@@ -165,10 +165,10 @@ A ProofRegister™ implementation is conformant with this specification if it ex
 
 ## 10. Authors
 
-Craig Ellrod, Founder & CEO, Nebulonium, Inc. (d/b/a HACKERverse)  
+Craig Thomas Ellrod  
 Castle Rock, Colorado  
 2026-07-13
 
 ---
 
-*Apache License 2.0 - Attribution to Craig Ellrod / Nebulonium, Inc. required.*
+*Apache License 2.0 - Attribution to Craig Thomas Ellrod required.*
